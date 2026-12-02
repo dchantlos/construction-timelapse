@@ -19,6 +19,8 @@ demo projects you can switch between from the top bar:
 **Customer guide: [IFC and ArcGIS construction timelapse workflows](docs/ifc-schedule-workflows.md).**
 Follow one installation activity from a planner's schedule to IFC components, a field-reported
 progress view, a JavaScript dashboard, and a repeatable P6 XML refresh.
+The [technical workflow slides (PDF)](docs/tracking-construction-with-arcgis-technical-workflows.pdf)
+are also available in the app under **Resources → Source & documentation**.
 
 ## Vertical and linear projects
 

@@ -47,10 +47,10 @@ const GROUPS = [
     group: "Source & documentation",
     items: [
       {
-        badge: "Guide",
-        title: "IFC and schedule workflows",
-        desc: "Link activities to components, report installation in Field Maps, build the JavaScript views, and refresh a P6 schedule.",
-        href: "https://dchantlos.github.io/construction-timelapse/docs/ifc-schedule-workflows.html"
+        badge: "PDF",
+        title: "Tracking Construction with ArcGIS – Technical Workflows",
+        desc: "Link schedule tasks to IFC components, convert IFC to 3D object feature layers, compare planned and field-reported progress, build a stakeholder dashboard in JavaScript, and refresh the GIS web app from Primavera P6.",
+        href: "https://dchantlos.github.io/construction-timelapse/docs/tracking-construction-with-arcgis-technical-workflows.pdf"
       },
       {
         badge: "GitHub",
